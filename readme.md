@@ -148,6 +148,12 @@ http://localhost:5173
 
 ---
 
+## Deployment
+
+- Website: https://sagnikhore.online
+
+
+
 ## 👨‍💻 Author
 
 **Sagnik Hore**
